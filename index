@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Spinova by Ody</title>
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/doyscripts/assets/6b83533834ed5d998f263eabcc57c5d3ceaaed67/spinova.png">
+    <style>
+        body, html {
+            margin: 0; padding: 0; height: 100%; width: 100%; overflow: hidden; background-color: #f8fafc;
+        }
+        iframe {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;
+        }
+    </style>
+</head>
+<body>
+    <iframe 
+        src="https://script.google.com/macros/s/AKfycbwrVvGrw0KygWM-dNYmFlf6cZ2tyOLQqlyQLtnF_0nS4AhlEpciySccOH-X9kAXx8KdSg/exec"
+        allow="clipboard-read; clipboard-write"
+    ></iframe>
+</body>
+</html>
